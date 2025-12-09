@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-
-import 'features/timer/timer_page.dart';
+import 'package:fvm_claude_code_demo/features/api/view/posts_page.dart';
 
 void main() {
   runApp(
@@ -21,7 +20,7 @@ class MainApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
-      home: const TimerPage(),
+      home: const PostsPage(),
     );
   }
 }
