@@ -1,0 +1,16 @@
+swagger_parser:
+  schema_path: schemes/jsonplaceholder.yaml
+  output_directory: lib/api/generated
+  language: dart
+  json_serializer: freezed
+  use_freezed3: true
+  root_client: true
+  root_client_name: JsonPlaceholderClient
+  export_file: true
+  put_clients_in_folder: true
+  squish_clients: true
+  clients_folder: clients
+  freezed_union_fallback_case: true
+  replacement_rules:
+    - pattern: DTO
+      replacement: ''
